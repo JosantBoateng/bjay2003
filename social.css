@@ -1,0 +1,103 @@
+
+body{
+    background-color: hsl(0, 0%, 8%) ;
+    display: flex;
+    justify-content: center;
+    text-align:center ;
+    font-family: Arial,  sans-serif;
+    font-weight: 200px;
+    height: 90vh;
+    margin-top: 50px;
+
+}
+.container{
+    width: 300px;
+    background-color: hsl(0, 0%, 12%);
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+.img{
+    border-radius: 50%;
+    margin-top: 10px;
+    height: 80px;
+    
+
+}
+.location{
+    color:  hsl(75, 94%, 57%);
+}
+p{
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+    font-size: 14px;
+}
+.btns button{
+    background-color:hsl(0, 0%, 20%) ;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+
+    
+}
+
+.btns{
+   gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.btns button:hover{
+    background-color:  hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%) ;
+}
+    
+/* .git{
+    padding: 5px;
+    
+    color: white;
+    margin: 30PX;
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+    
+
+}
+.front{
+    padding: 5px;
+    margin: 10PX;
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+}
+.Linkedin{
+     padding: 5px;
+    margin: 10PX;
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+     
+}
+.Twitter{
+     padding: 5px;
+    margin: 10PX;
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+}
+.Instagram{
+     padding: 5px;
+    margin: 10PX;
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+    box-shadow: none;
+}
+.git:hover{
+    background-color: #F7FF7F;
+    transform: scale(1.5s);
+    
+
+
+} */
